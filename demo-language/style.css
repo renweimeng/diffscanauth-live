@@ -7,7 +7,7 @@
   box-sizing: border-box;
   display: flex;
   align-items: center;
-  justify-content: space-between;
+  justify-content: flex-end;
   gap: 12px;
   height: var(--demo-language-height);
   padding-inline: 14px;
@@ -18,7 +18,6 @@
 }
 
 .demo-language-bar a { color: inherit; text-decoration: none; }
-.demo-language-back:hover { text-decoration: underline; text-underline-offset: 3px; }
 .demo-language-options { display: flex; gap: 2px; padding: 2px; border: 1px solid #344259; border-radius: 999px; }
 .demo-language-options a { padding: 5px 10px; border-radius: 999px; font-size: 12px; }
 .demo-language-options a:hover { background: #203049; }

@@ -9,10 +9,6 @@ document.title = english ? root.dataset.titleEn : root.dataset.titleZh;
 const bar = document.createElement("nav");
 bar.className = "demo-language-bar";
 bar.setAttribute("aria-label", english ? "Project navigation" : "项目导航");
-const back = document.createElement("a");
-back.href = `https://renweimeng.com/${locale}/projects`;
-back.className = "demo-language-back";
-back.textContent = english ? "All projects" : "所有项目";
 const languages = document.createElement("div");
 languages.className = "demo-language-options";
 for (const [value, label] of [["zh", "中文"], ["en", "English"]]) {
@@ -30,7 +26,7 @@ for (const [value, label] of [["zh", "中文"], ["en", "English"]]) {
   });
   languages.append(link);
 }
-bar.append(back, languages);
+bar.append(languages);
 document.body.prepend(bar);
 
 import(english ? root.dataset.entryEn : root.dataset.entryZh).catch((error) => {
